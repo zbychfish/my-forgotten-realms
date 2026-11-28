@@ -1,4 +1,4 @@
-# Under Cosntruction
+# Parę spraw do uporządkowania w Nashkel
 
 ## Świątynia Lathandera &nbsp;<span class="cb">89</span> { .divider }
 
@@ -93,6 +93,86 @@ Człowiek · Łowca · Neutralny dobry
 
 **Pelligram** usiadła na tylnych łapach tuż obok **Minsca** i wpatrywała się w **Boo**, który spokojnie siedział na ramieniu wielkiego wojownika. **Sandrah** zwróciła na to uwagę, że chomik bardzo lubił wielką kotkę. Czarodziejka wyczuwała w drapieżniczce raczej zainteresowanie niż głód. **Minsc** odparł, że wielki kot nigdy nie zjadłby **Boo**, bo obaj mieli ten sam duch wojownika i rozumieli się bez słów. **Sandrah** podeszła do pantery i delikatnie pogłaskała ją po głowie. **Pelligram** zamruczała, a **Minsc** dodał, że **Boo** polubił także ją tak jak i jej kotkę. Wszyscy byli więc przyjaciółmi. Przyznała mu rację i ostrożnie dotknęła chomika, a **Minsc** nie miał nic przeciwko temu.
 
-Postanawiamy wybrać się do dworu (23), gdzie poprzednio przyłapaliśmy córkę mieszkających tam szlachciców Samanthę. Może Sam to własnie ona? Na parterze zagadnęliśmy pokojówkę, która mruknęła pod nosem, że nie mogła znieść córki pani domu. Ktoś powinien dać tej smarkuli nauczkę, zanim sama to zrobi. **Sandrah** zdziwiła się, że dziewczyna nie może być aż tak okropna, i usłyszała, że to tylko zmęczenie. Prosiła, by nie donosić o tym państwu. Gdy czarodziejka pokazała jej monetę i zapytała, czy coś jej mówi, pokojówka speszyła się, zaprzeczyła i uciekła pod pretekstem pracy. Wtedy zleciliśmy Jen'lig sprawdzenie kieszeni pokojówki i co podejrzewaliśmy miała przy sobie fałszywe monety.
+Postanawiamy wybrać się do dworu (23), gdzie poprzednio przyłapaliśmy córkę mieszkających tam szlachciców Samanthę. Może Sam to własnie ona? Na parterze zagadnęliśmy pokojówkę, która mruknęła pod nosem, że nie mogła znieść córki pani domu. Ktoś powinien dać tej smarkuli nauczkę, zanim sama to zrobi. **Sandrah** zdziwiła się, że dziewczyna nie może być aż tak okropna, i usłyszała, że to tylko zmęczenie. Prosiła, by nie donosić o tym państwu. Gdy czarodziejka pokazała jej monetę i zapytała, czy coś jej mówi, pokojówka speszyła się, zaprzeczyła i uciekła pod pretekstem pracy. Wtedy zleciliśmy Jen'lig sprawdzenie kieszeni pokojówki i co podejrzewaliśmy miała przy sobie fałszywe monety. Pokojówka zbyła drużynę burknięciem, że miała już iść, lecz gdy **Leech** zapytał, jak podrobiona moneta znalazła się w jej kieszeni, zbladła. To ona wręczyła fałszywki **Xevecowi**, by pozbył się **Samanthy**. Dziewczyna w końcu pękła. Znienawidziła tę diablicę, bo od dawna zamieniała jej życie w piekło. Prawdziwego złota nie miała dość, by opłacić takie zlecenie, więc poszukała **Xevecа** i liczyła, że ten głupiec niczego nie zauważy. Gra się skończyła. **Leech** kazał jej zgłosić się do władz. Pokojówka westchnęła, zaakceptowała jego decyzję bo przynajmniej ocali skórę. Nie chciała tylko wracać do więzienia. **Xevec** mówił prawdę. Wynajęła go pokojówka **Samanthy** warto by było jeszcze raz odwiedzić żebraka, by zebrać więcej informacji (The Case of the Counterfeit Coins 139).
+
+## Jarmark w Nashkel &nbsp;<span class="cb">93</span> { .divider }
+
+![Jarmark w Nashkel](../maps/BG4900.webp){ .center-img width="40%" }
+
+Pojawił sie handlarz zwierzątek (26) zachwalający swój towar, przekonany, że każdy z przybyszów ma w rodzinie dziecko, a co może być lepszym prezentem niż mały, miły pupil. **Minsc** przyznał, że nie każdy ma szczęście posiadać miniaturowego olbrzymiego chomika, ale zwykły chomik jest lepszy niż nic. **Sandrah** zapytała, po co jej gryzoń. Zanim handlarz zdążył odpowiedzieć, zauważył chłopca kręcącego się przy klatkach i kazał mu trzymać ręce przy sobie. **Edward** zarzekał się, że niczego nie dotykał, chciał tylko pogłaskać słodkie futerka, i westchnął, że mama mogłaby mu kupić chomika. Handlarz prychnął, że dzieci chcą pupila, nie mając pieniędzy, a ten był bardziej uparty od innych. Bez pieniędzy nie ma chomika, prosta sprawa. Chwilę później zbladł. Jednego chomika brakowało, a on widział go na ramieniu rosłego rashemeńskiego towarzysza. Oskarżył drużynę o kradzież. **Sandrah** wyjaśniła, że to **Boo** i że na pewno nie pochodził od niego. Handlarz machnął ręką. Co to za dzień, najpierw ten głupi chłopak, a teraz to. Postanowił przenieść swój kram w zupełnie nowe miejsce, zajrzeć do przyjaciela po nagrodzonego królika, a potem ruszyć do *Wrót Baldura*.
+
+**Minsc** był przekonany, że drużyna czyni dobro, a wszyscy zapamiętają bohaterów **Minsca**, **Boo** i ich przyjaciół. **Leech** przytaknął, że dobre czyny rodzą się z dobrych przykładów. Berserker rozpędził się jeszcze bardziej. Należało dawać złu przykład, a gdy ktoś zboczy ze ścieżki dobra w błoto nikczemności i zostawi krwawe ślady na ich śnieżnobiałych kafelkach, **Boo** będzie miał czyste wióry do spania. Młody gnom odpowiedział przeciągłym „ooookej”.
+
+Wojownik nie dawał za wygraną. Szli ścieżką chwały, a **Boo** był dumny, że mógł w tym uczestniczyć. Drobny akt dobroczynności nie był według **Leecha** warty takiego szumu. **Minsc** nalegał, by mówić głośniej. Zło należało napełniać lękiem, bo ciche opowieści o chomikach były głupie, ale człowiek i jego chomik rozrywający zło na kawałki to coś, co przeraża. W końcu młody gnom machnął ręką i zgodził się, że ich czyny rozbrzmią w uszach złoczyńców jak zapakowane pudełko z napisem „nie otwierać przed zimowym świętem”. **Minsc** uznał, że wreszcie mówił jego językiem, i obiecał, że następnym razem zdobędą mu chomika albo lodowego łasiczka, jak mu bardziej odpowiadało. Takie wyczyny miały wpisać ich imiona w pieśni skaldów i bardów, stąd aż do jego ojczyzny.
+
+Potem wojownik zamilkł i zaniepokojony szepnął do **Boo**, że coś mu nie pasuje. **Leech** zapytał, co się stało. **Minsc** przyznał, że lubił towarzystwo, lecz osiem łap na jego skórze to nieco za dużo. Młody gnom zawołał, że Minsc ma dwa chomiki. Tępawy towarzysz zachichotał, że oba teraz się mogą bawić. **Leech** uznał, że sprawa była poważna, bo rzeczywiście ukradli chomika, tak jak mówił handlarz, i trzeba go oddać. **Minsc** uznał, że to dobry pomysł.
+
+Wojownik zaczął pokazywać młodemu gnomowi chomika. Wyjął jednego, ale to był **Boo**, potem drugiego, lecz tego też znał jako **Boo**. **Leech** upewnił się, czy na pewno są dwa. Zwierzak bardzo dobrze się chował. Wreszcie berserker triumfalnie wydobył szukane zwierzątko i pokazał je swemu towarzyszowi. Zdecydował, że chomik zostanie przy nim, dopóki nie odnajdą handlarza. Nikomu innemu go nie odda, a **Boo** na pewno nie chciałby inaczej. Edward zdradził nam, że handarz udał się do Pomocnej Dłoni ale po chwili namysłu uznaliśmy, że nadmiarowy chomik może być wielkim skarbem dla chłopca i tak pozbyliśmy się gryzoniowego balastu (Hamster Dilemma 141).
+
+**Jen’lig** uznała, że w głowie wielkiego wojownika jest więcej z szczura niż z rozumu. **Minsc** oburzył się, że **Boo** nie jest szczurem, tylko olbrzymim kosmicznym chomikiem, a githyanki syknęła, że nie jest jaszczurką, lecz wędrowczynią planów, i że nigdzie nie spotkała takiego zwierzęcia. Rada, by walczyć głową, nie oznaczała rozbijania nią czaszek, lecz używanie tego, co w środku, o ile cokolwiek tam było. Berserker zapewnił, że razem z **Boo** kopią zło prosto w tyłek, ale chomik zdecydował, że na razie nie będą kopać **Jen’lig**, bo nie wiadomo, czy jest zła. Githyanki skwitowała to krótko, że lepiej rozmawiać z chomikiem niż z człowiekiem.
+
+**Selena Stardancer** (25) powitała drużynę z uśmiechem kota, który dorwał się do śmietanki, i z ciekawością zajrzała do papierów, które ktoś o niej i jej załodze spisał. Uznała, że spisali się znakomicie. Teraz armia na jakiś czas da jej spokój, a sztywni żołnierze, którzy wtykali nosy tam, gdzie nie trzeba, będą się drapać po głowach. Przysięgła, że dotrzyma słowa, i zapowiedziała, że spotkają się w siedzibie gildii. Dodała jeszcze z rozbawieniem, że nie sądzili chyba, iż ktoś zdoła się po tych stronach przemknąć bez jej wiedzy. Jej załoga miała swoje sposoby.
+
+Wrócili do Procusa (24). Z **Seleną** i jej załogą po stronie gildii *Nashkel* miało stać się dla Oka Gorgony żyzną glebą, a wpływy mogły rosnąć powoli i po cichu, bez zbędnej uwagi. Każde przedsięwzięcie wymagało jednak złota, więc miał na oku kilka łatwych celów. Pierwszym był alchemik handlujący miksturami w jednym z namiotów jarmarku. Dobrze zarabiał na gościach karnawału, a ostatnio zrobił się nieostrożny i zostawiał pokaźną sumę w zamkniętej skrzyni. Drugim cel stanowił wielki dwór w sercu *Nashkel*. Podobno najmłodsza córka gospodarzy potajemnie odkładała monety na ucieczkę z kochankiem. Jej skrytka czekała na drugim piętrze, za holem ozdobionym żyrandolami, w misternie zdobionej skrzyni. Ostatnim celem była karczma w *Nashkel*, znana z dyskretnej atmosfery. Do pokoi barmana prowadziły ukryte drzwi na tyłach, a monety spoczywały pod fałszywym dnem skrzyni na wino. **Procus** poprosił, by nie rzucać się w oczy i wrócić z łupem. Gildia liczyła na jego fachowość (Foundations of Intrigue 139).
+
+Pierwszy mieszek znależliśmy w niestrzeżonym namiocie na jarmarku (11). Po dwa pozostałe udajemy się do miasta.
+
+## Nashkel &nbsp;<span class="cb">94</span> { .divider }
+
+![Nashkel](../maps/BG4800.webp){ .center-img width="40%" }
+
+Kradzież złota zarówno na dworze (23) jak i w karczmie (4) nie należała do wyzwań (Foundations of Intrigue 139). Wracamy do Procusa.
+
+## Jarmark w Nashkel &nbsp;<span class="cb">95</span> { .divider }
+
+![Jarmark w Nashkel](../maps/BG4900.webp){ .center-img width="40%" }
+
+**Procus** obejrzał łup z uznaniem. Wiadomo było, że **Leech** ma do tego smykałkę. Złoto stanowiło fundament ich małego imperium, bo gildia miała teraz solidną bazę, załogę zdolną o siebie zadbać i sakiewkę na dobry start. Dzięki tym staraniom wszystko szło ku sukcesowi. **Rigaldo** nie mógł się doczekać wieści, więc młody gnom miał ruszać z powrotem do *Oka Gorgony* i przekazać mu nowinę. Byli na progu czegoś wielkiego (Foundations of Intrigue 139).
+
+Bliskość Samotnych Szczytów skłoniła drużynę na spotkanie z kanibalką.
+
+## Samotne Szczyty &nbsp;<span class="cb">96</span> { .divider }
+
+![Samotne Szczyty](../maps/BG4400.webp){ .center-img width="40%" }
+
+**Sandrah** wspomniała, że w okolicy stała stara, opuszczona chata (9). Nie była zbyt wygodna, ale dawała suche schronienie na noc. **Leech** dostrzegł w jej oku obiecujący błysk i uznał, że tym razem potrafi czytać w jej myślach. Pocałował ją, a potem zaproponował, by nie marnować czasu i ruszyć na poszukiwanie. Nie musieli iść daleko. W chacie napotkali małą **Sukię**, która rzuciła się ku nim z błaganiem, by zaprowadzili ją do mamy. Uciekła tu, gdy nadciągnęły wielkie, złe ogry, a mama została na zewnątrz i wciąż nie wróciła. **Shar-Teel** zaskakująco łagodnie spytała, jak dziewczynka się tu dostała, po czym obiecała, że odnajdą jej matkę i uratują ją, a mała ma na nich zaczekać. **Sukia** zaprotestowała, że nie zniesie samotności. Ogry mogły w każdej chwili zwęszyć ją w chacie, więc wolała pójść z nimi i ukryć się w ich cieniu. Wojowniczka ustąpiła. Dziewczynka miała trzymać się środka grupy, schować za najbliższym drzewem, gdy rozpocznie się walka, i zachować ciszę, bo ogry słyszały każdy szept. **Sukia** uznała, że to dobrzy ludzie, i poprosiła, by ruszyli natychmiast.
+
+Rzeczywiście nieco dalej znależliśmy kilka ogrów ale nie było przy nich matki dziecka. Gdy **Leech** zapytał, czy dziewczynka pamięta, gdzie ostatnio widziała mamę, **Sukia** parsknęła śmiechem. Jej przyjaciele mieli rację, gnomy zawsze nabierają się na tę starą sztuczkę z małą dziewczynką w potrzebie. Młody gnom uznał, że takie żarty nie przystoją, ale ona tylko zachichotała, że będzie teraz używać tego triku częściej. Czar prysł i Sukia okazał się wielkim orkiem a zaraz potem pojawił sie ogrzy mag. Nie wiedzieli jednak z kim zadarli.
+
+![](../images/sukia.webp){ .center-img width="60%" }
+
+Gdy okolica okazała się bezpieczna, **Sandrah** spojrzała na **Leecha** tym szczególnym, niemal nie do odparcia spojrzeniem małej dziewczynki i zapytała, czy wciąż ma ochotę zajrzeć do opuszczonej chaty. Odparł, że kilka ogrów nie zepsuje mu humoru, kiedy w grę wchodzi miłość do niej. Łaknął jej ust bardziej niż kiedykolwiek. Postanowiła więc dodać mu sił na drogę, bo nie chciała patrzeć, jak osuwa się z wyczerpania, zanim dotrą do ich gniazdka. Pocałowała go tak gorąco, że ożywiło go to bardziej niż jakakolwiek mikstura.
+
+Ponownie dotarli do chaty (9). **Leech** rozejrzał się z lekkim zwątpieniem i zauważył, że to miejsce niezbyt przypomina pałac, do jakiego **Sandrah** była przyzwyczajona. Przypomniała mu jednak, kto pierwszy wypatrzył ten schron. Dach był cały, wiatr zostawał na zewnątrz, w kącie czekał zapas drewna do kominka, a z ostatniego miasta mieli butelkę wina i dwa króliki upolowane po drodze. Czegóż więcej trzeba? Młody gnom przyznał, że to i tak lepiej niż jaskinia pełna starego niedźwiedziego łajna, w której chronili się poprzedniej nocy przed deszczem. Potem **Sandrah** niespodziewanie zmieniła się w zapobiegliwą gospodynię. Poprosiła go o rozpalenie ognia, a sama wzięła się za układanie słomy z na wpół zjedzonej sterty i zakryła ją jednym ze swoich drogich płaszczy, wyciągniętym z plecaka. Pozostali towarzysze dołączyli do pracy, przestawiali skrzynie, beczki i deski. Gdy **Leech** odwrócił się od dopalającego się ognia, w izbie stał już prowizoryczny stół i stołki. Na stole leżał koc, a w małej butelce zamiast wazonu tkwiło kilka słoneczników. Młody gnom uznał, że widywał w mieście ludzi mieszkających w gorszych miejscach. Aż dziw, co odrobina pomysłowości potrafi wyczarować z niczego. Tym bardziej był zachwycony ty miejscem po tym co robili wspolnie pod kocem zanim zasneli.
+
+Rano **Jen’lig** zagadnęła **Sandrah**, a rozmowa zeszła na złodziei, o których githyanki nie miały dotąd pojęcia. U jej ludu nikt nie okradał swoich. Kradli obcy, na przykład ten, który zabrał miecz, za którym wojowniczka została wysłana. Żeby go znaleźć, uznała, że trzeba myśleć jak złodziej, a to wymagało nauczenia się ich sztuczek. Obcy kradną od githyanki, więc githyanki będzie kraść z powrotem. Pomysł zaskoczył **Sandrah**. Po tym, co czytała o jej rodzie, nie spodziewała się aż takiej inicjatywy. Githyanka wyjaśniła, że wędrowiec planów, kapitan, musi często decydować sam i potrafić myśleć samodzielnie, choć zbyt wiele myślenia bywa groźne. Gish albo kapitan nie wyrusza samotnie na misję, chyba że jest kimś wyjątkowym, zdolnym podróżować po *Prime* w pojedynkę.
+
+Gnomia kanibalka o wdzięcznym imieniu Lenovella (10) nie była żadnym wyzwaniem, będziemy mogli zdać relację Eloran (The Hungry Halfing 134).
+
+Podążamy do Beregost bo kilka spraw wyjaśnionych.
+
+Bestiariusz: xvart, ogr berkersek, ogrillion, ogrzy mag
+
+## Przełęcz Nashkel &nbsp;<span class="cb">97</span> { .divider }
+
+![Przełęcz Nashkel](../maps/BG4300.webp){ .center-img width="40%" }
+
+Na trakcie nasz drużyna natknęła się na dwie ogrzyce, **Chop** i **Cru** (6), które właśnie szykowały się do kolacji. Daniem miał być **David Jansen**, gnom iluzjonista i minstrel. Nie stracił jednak rezonu. Przywitał nowych słuchaczy pochwałą, że to wielka pociecha nie umierać w samotności, tylko w towarzystwie takich tępaków. Ciotka **Marta** będzie z niego dumna, gdy się dowie, jak o włos uniknął zostania przystawką, bo Jansenowie rzadko kończą w żołądkach potworów, a jeszcze rzadziej mają okazję się tym pochwalić. Zagadał się tak, że zaczął już opowiadać o kuzynie **Janie** i przemycie małp, a ogrzyce zawołały zgodnie, żeby się zamknął. **Leech** nie zamierzał patrzeć, jak mały gnom trafia na ruszt. Zawołał, że już idą mu na ratunek, więc **David** błyskawicznie zmienił repertuar. Obiecał rozgłosić wszem wobec odwagę szlachetnych poszukiwaczy, a skoro tak, to zacznie natychmiast, bo nie nazywa się **David Jansen**, sławny iluzjonista i minstrel. Pożegnał ogrzyce uprzejmie, bo nie żywił urazy. Ich czyny wynikały z połączenia wyjątkowo niskiego intelektu z jego niezwykłym urokiem osobistym, a szkoda, że pomyliły fascynację z apetytem. **Chop** burknęła tylko, że fast food i tak jest niezdrowy, a ci nowi są więksi i mniej tłuści. Wtedy rozpoczęła się walka, z której drużyna wyszła zwycięsko. :material-trending-up: Reputacja +1
+
+Bestiariusz: kobold
+
+## Nadbrzeżny Trakt &nbsp;<span class="cb">98</span> { .divider }
+
+![Nadbrzeżny Trakt](../maps/BG2800.webp){ .center-img width="40%" }
+
+Omijają Beregost aby odwiedzić trakt na pólnocy i zgodnie z informacjami od Liedel. Namrafiamy na ukrytą jaskinię (16). W niej grupa wojowników kompletnie oszlała atakuje nas bez jakiejkolwiek dyskusji. Urthadar, Riffolk Wyne, Adokul, Adogeon Sharpgrin, Durgig Shadowbrand, Dico zginęli i jedynie Presfiel ranna mamrotała pod nosem obce, niepokojące słowa, powtarzając je jak zaklęcie. **Sandrah** zwróciła się do **Finch** z pytaniem, czy potrafi pomóc biednej kobiecie. Kronikarka zawahała się. Dużo czytała o demonicznych opętaniach i znała święte słowa, które zmuszały demona do opuszczenia ciała, ale obawiała się, że nie obędzie się bez walki. Nie było czasu na wątpliwości. **Sandrah** poleciła jej zacząć, a resztą drużyna się zajmie. **Finch** rozpoczęła rytuał, który miał wydobyć demona z elfki i sprawić, by przybrał postać, z którą będzie można się zmierzyć. Rytuał sie powiódł i stanąl przed nami demon cienia.
+
+![](../images/shadow_demon.webp){ .center-img width="60%" }
+
+Gdy demon opuścił ciało **Presfiel**, elfka otrząsnęła się zdezorientowana. **Leech** nie miał czasu na łagodne powitania, bo przyszedł po lustro, które miał odzyskać. Wydobyła je z juków, zdumiona, że tak łatwo je znaleziono. Wykopaliska wzięły je za zwierciadło prawdziwego widzenia, a ona wyruszyła, by pokazać je **Yarelowi**. Szkło zniknęło jednak bez śladu, jakby się roztopiło. Przeprosiła, ale młody gnom uznał, że wystarczy mu sama rama. Elfka oddała ją z ulgą, bo po ocaleniu życia było to najmniej, co mogła zrobić. Chciała jeszcze ostrzec zespół wykopaliskowy, że w podziemiach może czyhać więcej niebezpieczeństw. Propozycję eskorty odrzuciła, bo do *Pomocnej Dłoni* było stąd niedaleko, a tam znajdzie posłańca. Podziękowała gorąco i wyraziła nadzieję, że jeszcze się spotkają (Black Hearts - The Huntress 87).
+
+Bestiariusz: demon cienia
+
+
 
 

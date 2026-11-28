@@ -28,7 +28,7 @@
 |Shank|BG2602|:material-close-circle:|🪦 - chiał usiec i uciecony został|       
 |Parda|BG2000|:material-check-circle:|Jak większość mnichów dużo słów mało pożytku|
 |Tethornil|BG2600|:material-check-circle:|Kolejny z wielu mnichów w Candlekeep|
-|Finch|BG2600|:material-check-circle:|Piękna kapłanka Deneir dla której znajdę każdą księgę|
+|Finch|BG2600|:material-check-circle: postać przyłączalna|Piękna kapłanka Deneir dla której znajdę każdą księgę|
 |Imoen|BG2600|:material-check-circle: postać przyłączalna|przyjaciółka na dobre i na złe,|
 |Gorion|BG2600|:material-check-circle:|🪦 - przybrany ojciec|
 |Sandrah|BG2700|:material-check-circle: postać przyłączalna|cóź nie roztsaniemy się z nią prawie w ogóle|
@@ -485,6 +485,30 @@
 |Ravella|BH0102|:material-check-circle:|strażniczka miejska|
 |Shargrailar|BG3400|:material-close-circle:|mag kultu Smoka|
 |Ravella|BG3300|:material-check-circle:|strażniczka miejska|
+|Xevec|BG3300|:material-check-circle:|żebrak co chciał być likwidatorem|
+|Zhontac|BG3300|:material-close-circle:|🪦 - nekromanta lubiący niebieskookich|
+|Procus|BG4900|:material-check-circle:|lider Oka Gorgony w Nashkel|
+|Selena Stardancer|BG4900|:material-check-circle:|sprytna szelma z Nashkel co do Oka Gorgony dołączyła|
+|Minsc|BG4800|:material-check-circle: postać przyłączalna|dryblas z głową w chmurach i chomikiem w kieszeni|
+|Boo|BG4800|:material-check-circle:|olbrzymi mały chomik Minsca|
+|Edward|BG4900|:material-check-circle:|co chomik chciał i dostał|
+|Sukia|BG4400|:material-close-circle:|🪦 - ogr co dziecko udawał|
+|Lenovella|BG4400|:material-close-circle:|🪦 - niziołek kanibal|
+|Chop|BG4300|:material-close-circle:|🪦 - ogrzyca co obiad chciała szykować|
+|Cru|BG4300|:material-close-circle:|🪦 - córunia Chop|
+|David Jansen|BG4300|:material-check-circle:|co daniem miał być dla ogrzyc|
+|Urthadar|BG2800|:material-close-circle:|🪦 - opętany przez demona|
+|Riffolk Wyne|BG2800|:material-close-circle:|🪦 - opętany przez demona|
+|Adokul|BG2800|:material-close-circle:|🪦 - opętany przez demona|
+|Adogeon Sharpgrin|BG2800|:material-close-circle:|🪦 - opętany przez demona|
+|Durgig Shadowbrand|BG2800|:material-close-circle:|🪦 - opętany przez demona|
+|Dico|BG2800|:material-close-circle:|🪦 - opętany przez demona|
+|Presfiel|BG2800|:material-check-circle:|co demona z niej wypędzono|
+
+
+
+
+
 
 Lendore - Restenford - Latarnia   - BH0125
 Lendore - Restenford - sklep Pheldmana   - BH0102

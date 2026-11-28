@@ -142,6 +142,14 @@
 |Liedel's Bounty: Zhontac|[Zobacz szczegóły](#q-138)|
 |The Case of the Counterfeit Coins|[Zobacz szczegóły](#q-139)|
 |Rescuing Dynaheir|[Zobacz szczegóły](#q-140)|
+|Hamster Dilemma|[Zobacz szczegóły](#q-141)|
+
+??? success "Hamster Dilemma"
+    - **Zleceniodawca:** Minsc po spotkaniu handlarza zwierząt domowych w jarmarku Nashkel.
+    - Niechcący jeden z chomików handlarza pojawił się w kieszeni Minsca.
+    - Powinniśmy oddać zwierzę ale handlarz udał się do Pomocnej Dłoni.
+    - Na szczęście Edward mały chłopiec z chęcią zaopiekował się małym gryzoniem.
+    <div id="q-141"></div>
 
 ??? warning "Rescuing Dynaheir"
     - **Zleceniodawca:** Minsc w Nashkel.
@@ -154,6 +162,8 @@
     - Przesluchując krupiera i burdel mamę ślad padł na lokalnego żebraka Heveca.
     - Faktycznie miał przy sobie fałszywe monety ale dostał je jak przedpłata usunięcia niejakiej Sam z Nashkel.
     - Postanawiamy spradzić kim była zleceniodawczyni.
+    - Sam to córka szlachy zaściankowej z Nashkel - Samantha. Jej pokojówka dręczona przez nią postanowiła zlecić zabójstwo aby się jej pozbyć.
+    - Nie mając złota, postanowiła użyć fałszywych monet. Darowaliśmy jej życie ale ma zgłosić się do straży i wyznać prawdę.
     <div id="q-139"></div>
 
 ??? warning "Liedel's Bounty: Zhontac"
@@ -175,11 +185,17 @@
 ??? warning "Foundations of Intrigue"
     - **Zleceniodawca:** Rigaldo w Oku Gorgony.
     - Mamy wesprzeć Procusa w Nashkel aby zbudować przyczółek organizacji w tym mieście i uniemożliwić działanie Złodziejom Cienia.
+    - Najpierw przekonujemy handlarza na jarmarku w Nashkel aby sprzedał nam namiot, gdzie możemy zarządzać naszym wpływem na te tereny.
+    - Procus zleca nam przeciągnięcie na swoją stronę zdolnej liderki lokalnych rzezimieszków - Seleny Stardancer.
+    - Udało się po zapewnienieu jej nietykalność poprzez kradzież obciążających ją dowodow z koszar w Nashkel.
+    - Na koniec Procus chciał abyśmy wykradli nadmiarowe mieszki ze złotem w kilku miejscach w Nashkel.
+    - Przekazujemy mu pieniądze i wracamy do Rigaldo.
     <div id="q-135"></div>
 
 ??? warning "The Hungry Halfling"
     - **Zleceniodawca:** Eloran w świątyni Lathandera.
     - Należy pozbyć się niziołka, który konsumuje podróżników. Jedzenie mięsa humanoidów nie przystoi damie!
+    - Spotykamy ją w Samotnych Szczytach i likwidujemy.
     <div id="q-134"></div>
 
 ??? success "The Theft of the Warehouse"
@@ -487,7 +503,8 @@
     - Okazuje się, że szuka słynnego dzieła Ars Amandi i przekonujemy go, że może zadowolić się repliką, która zamierzamy dla niego zdobyć.
     - Kopię księgi posiadał Firebead z Beregost.
     - Przekazujemy księgę orkowi ale okazuje się skradzione wcześniej księgi gdzieś sie zapodziały. Tylko jedna szcześliwie ocałała. Tak czy inaczej ork odszedł usatysfakcjonowany uzyskaniem dostępu do poszukiwanego przez niego poradnika.
-    - 
+    - Illasera podziękowała za odzyskaną księgę i zleciła przeszukanie terenu na północy, gdzie grasowała banda Weseli kompani z Luskan i odnależli magiczne lustro.
+    - Odnależliśmy ich w jaskini kolo Nabvrzeżnego Traktu. Zostali opetani przez demona z wykopalisk. Udało się wypędzić demona z archeolożki Presfiel i odzyskać ramę poszukiwanego lustra.
     <div id="q-87"></div>
 
 ??? warning "Vai's Bounty Upon Bandits"
