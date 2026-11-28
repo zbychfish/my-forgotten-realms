@@ -1,6 +1,6 @@
 # Ostatnie sprawy przed Nashkel.
 
-![](../images/ostatnie_sprawy_przed_nashkel.webp){ .center-img width="80%%" }
+![](../images/ostatnie_sprawy_przed_nashkel.webp){ .center-img width="100%%" }
 
 ## Ustronne Jezioro&nbsp;<span class="cb">16</span> { .divider }
 

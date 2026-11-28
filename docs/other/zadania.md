@@ -135,7 +135,52 @@
 |Bandits on Bald Hill|[Zobacz szczegóły](#q-131)|
 |Gnoll Attacks|[Zobacz szczegóły](#q-132)|
 |The Theft of the Warehouse|[Zobacz szczegóły](#q-133)|
+|The Hungry Halfling|[Zobacz szczegóły](#q-134)|
+|Foundations of Intrigue|[Zobacz szczegóły](#q-135)|
+|Liedel's Bounty: Aisha|[Zobacz szczegóły](#q-136)|
+|Liedel's Bounty: Katreda|[Zobacz szczegóły](#q-137)|
+|Liedel's Bounty: Zhontac|[Zobacz szczegóły](#q-138)|
+|The Case of the Counterfeit Coins|[Zobacz szczegóły](#q-139)|
+|Rescuing Dynaheir|[Zobacz szczegóły](#q-140)|
 
+??? warning "Rescuing Dynaheir"
+    - **Zleceniodawca:** Minsc w Nashkel.
+    - Poprosił o pomoc w uwolnieniu jego podopiecznej Dynaheir. Wiezione jest podobno w twerdzy gnolli na zachodzie.
+    <div id="q-140"></div>
+
+??? warning "The Case of the Counterfeit Coins"
+    - **Zleceniodawca:** Gilbald w Oku Gorgony.
+    - Ktoś użył fałszywych monet podczas gry w szulerni.
+    - Przesluchując krupiera i burdel mamę ślad padł na lokalnego żebraka Heveca.
+    - Faktycznie miał przy sobie fałszywe monety ale dostał je jak przedpłata usunięcia niejakiej Sam z Nashkel.
+    - Postanawiamy spradzić kim była zleceniodawczyni.
+    <div id="q-139"></div>
+
+??? warning "Liedel's Bounty: Zhontac"
+    - **Zleceniodawca:** Liedel w Oku Gorgony.
+    - Celem jest nekromanta Zhontac, przebywające obecnie w Beregost a nikt nie lubi takich magów w pobliżu.
+    - Chiał abyśmy pomogli mu w badaniach i dostarczyli mu zwłoki. Już nikogo nie wskrzesi.
+    <div id="q-138"></div>
+
+??? warning "Liedel's Bounty: Katreda"
+    - **Zleceniodawca:** Liedel w Oku Gorgony.
+    - Mamy znaleźć niewolnice i uciekinierkę. Sprawa wydaje się bardzo dziwna.
+    <div id="q-137"></div>
+
+??? warning "Liedel's Bounty: Europea"
+    - **Zleceniodawca:** Liedel w Oku Gorgony.
+    - Mamy znaleźć niewolnice i uciekinierkę. Sprawa wydaje się bardzo dziwna.
+    <div id="q-136"></div>
+
+??? warning "Foundations of Intrigue"
+    - **Zleceniodawca:** Rigaldo w Oku Gorgony.
+    - Mamy wesprzeć Procusa w Nashkel aby zbudować przyczółek organizacji w tym mieście i uniemożliwić działanie Złodziejom Cienia.
+    <div id="q-135"></div>
+
+??? warning "The Hungry Halfling"
+    - **Zleceniodawca:** Eloran w świątyni Lathandera.
+    - Należy pozbyć się niziołka, który konsumuje podróżników. Jedzenie mięsa humanoidów nie przystoi damie!
+    <div id="q-134"></div>
 
 ??? success "The Theft of the Warehouse"
     - **Zleceniodawca:** Gelpas obwiniający nas za kradzież czarnej perły.
@@ -227,10 +272,11 @@
     - Z użyciem mapy udaje się nam dotrzeć do rogatek miasta.
     <div id="q-121"></div>
 
-??? warning "Whispers of the Carousel"
+??? success "Whispers of the Carousel"
     - **Zleceniodawca:** Rigaldo w Oku Gorgony.
     - Mamy wykraść zatrute sztrzałki grupie oszustów w namiotach hazardowych w jarmarku w Nashkel.
     - Jen'lig okrada ośmiu krupierów i przekazujemy je Arioshowi oczekującymi na nie na skraju lasu.
+    - Po powrocie Rigaldo jest zachwycony z udanego przejęci licencji i zwiekszenie wpływów na południu.
     <div id="q-120"></div>
 
 ??? success "Drienne's Cat"
@@ -263,11 +309,11 @@
 
 ??? warning "The Twisted Rune"
     - **Zleceniodawca:** Assasyn spotkany na szlaku.
-    - Przy nic fragment raportu mówiacy o stowarzyczeniu i wzmiankująca jej siedmu przywódców
+    - Przy nim fragment raportu mówiący o stowarzyszeniu i wzmiankująca jej siedmu przywódców
     - Warto dowiedziec się więcej.
     <div id="q-114"></div>
 
-??? success "Ogre Hunting"
+??? success "Xvart Raids"
     - **Zleceniodawca:** Hulrik w Samotnych Szczytach.
     - Prosi o ochronę jego trzody przed xvartami.
     - Nic trudnego.
@@ -318,6 +364,7 @@
     - **Zleceniodawca:** Carsa przy moście Firewine.
     - Pomimo zabicia Kahrka zadanie pozostaje otwarte (raczej bug w modzie).
     - Technicznie zrobione poprawnie
+    - Zadanie wykonane!
     <div id="q-105"></div>
 
 ??? success "Ghostly Knights in Firewine"
@@ -420,7 +467,7 @@
     - Odnaleźliśmy amulet i trzeba nam wrocić do właściciela.
     - Gallena z uzyciem amuletu w wizjach zobaczyła że katana jest złamana i dwie jej cześci znajdują się osobno.
     - Obiecałem je odnaleźć.
-    - Odłamane ostrza miecza znajdujemy przy trollu w Dolinie Grobowców.
+    - Odłamane ostrze miecza znajdujemy przy trollu w Dolinie Grobowców.
     <div id="q-89"></div>
 
 ??? success "Elminster's Daughter"
@@ -525,10 +572,11 @@
     - Razem z Garrickiem odnajdujemy na wzgórzach Ulcaster i na życzenie kończymy jego i towarzyszącym mu zombie jestectwo
     <div id="q-75"></div>
 
-??? warning "A Zhent Agent"
+??? success "A Zhent Agent"
     - **Zleceniodawca:** Eloran w świątyni Lathandera
     - Mamy zabić agent Zhentarimów podązającego do Beregost z Pomocnej Dłoni.
     - Agent zlikwidowany na Nadbrzeżnym Trakcie.
+    - Eloran została poinformowana
     <div id="q-74"></div>
 
 ??? success "The Rat King"
@@ -583,6 +631,7 @@
     - Oublek nie jest zadowolony ze kapłani chronią Brage'a i liczy na właściwe potraktowanie mordercy.
     - Nalin potwierdził, że miecz, który dostał Brage'a jest przeklęty i porposił o kontynuacje śledztwa.
     - W obozie bandytów znależliśmy list do Tazoka od Bordy, który był zleceniobiorcą, jego kontakt powinniśmy znaleźć w jarmarku Nashkel.
+    - Niestety kontakt niedostępny zginął wcześniej z naszej ręki, może znajdziemy inny trop?
     <div id="q-66"></div>
 
 ??? success "Prism the Sculptor"
@@ -643,9 +692,10 @@
     - Kessa była wdzięczna za pomoc.
     <div id="q-58"></div>
 
-??? warning "Kivan and Tazok"
+??? failure "Kivan and Tazok"
     - **Zleceniodawca:** Kivan w Wysokim Żywopłocie.
     - Pomóc Kivanowi zemścić się na Tazoku za zabójstwo bliskiej mu osoby.
+    - Kivan jest zbyt wybuchowy, żeby postawić go twarzą w twarz z mordercą jego miłości. Wolimy wyeliminować Tazoka po cichu aby móc uratować Henninga.
     <div id="q-57"></div>
 
 ??? warning "Destroy the Cursed Bracers"

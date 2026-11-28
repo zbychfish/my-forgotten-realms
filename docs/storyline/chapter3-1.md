@@ -4,8 +4,6 @@
 
 *Śmierć Mulaheya z pewnością uspokoi sterroryzowanych mieszkańców Nashkel, lecz mnie nie przyniosła ulgi. Półork odpowiadał za nieszczęścia w kopalni, ale kryzys żelaza obejmował zbyt rozległy obszar, by mógł być wyłącznie jego dziełem. Odnalezione listy potwierdzały istnienie większego spisku i wskazywały na powiązania z bandytami pustoszącymi Wybrzeże. Nie pozostawało nic innego, jak podążyć tym tropem.*
 
-![](../images/chap3-1.webp){ .center-img width="70%%" }
-
 ## Dolina Grobowców&nbsp;<span class="cb">32</span> { .divider }
 
 ![Dolina grobowców](../maps/BG5000.webp){ .center-img width="40%" }

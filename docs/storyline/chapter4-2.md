@@ -1,6 +1,6 @@
 # Tajni agenci i zapomniani uczniowie
 
-![](../images/chap4-2.webp){ .center-img width="80%%" }
+![](../images/chap4-2.webp){ .center-img width="100%%" }
 
 ## Pomocna Dłoń&nbsp;<span class="cb">79</span> { .divider }
 

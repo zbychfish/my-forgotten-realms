@@ -1,6 +1,6 @@
 # Miłość, zemsta i ciepłe skarpety.
 
-![](../images/milosc_zemsta_skarpety.webp){ .center-img width="40%" }
+![](../images/milosc_zemsta_skarpety.webp){ .center-img width="100%" }
 
 ## Wysoki Żywopłot&nbsp;<span class="cb">13</span> { .divider }
 

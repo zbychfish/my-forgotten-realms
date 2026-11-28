@@ -1,6 +1,6 @@
 # Kilka spraw w Lendore
 
-![](../images/chap4-3.webp){ .center-img width="80%%" }
+![](../images/chap4-3.webp){ .center-img width="100%%" }
 
 ## Lendore&nbsp;<span class="cb">88</span> { .divider }
 

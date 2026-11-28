@@ -1,8 +1,6 @@
 # Tropem żelaza
 
-![](../images/chap2-1.webp){ .center-img width="70%%" }
-
-![](../images/nashkel.webp){ .center-img width="80%" }
+![](../images/nashkel.webp){ .center-img width="100%" }
 
 *Po pospiesznej ucieczce z Candlekeep problemy nękające Wybrzeże Mieczy wciąż zlewały się w trudny do uporządkowania chaos. **Gorion** z pewnością nie chciałby jednak, aby jego wychowanek pozostawał bezczynny. Zbadanie kryzysu żelaza i wydarzeń w kopalni Nashkel mogło rzucić nieco światła również na niepewne położenie samego Leecha. Młody przywódca nie wiedział jeszcze, czy kłopoty regionu mają związek z zasadzką, śmiercią przybranego ojca i kolejnymi kontraktami wystawianymi na jego głowę. Wkrótce miał się przekonać, że na Wybrzeżu Mieczy przypadkowe zdarzenia wyjątkowo często okazują się fragmentami tej samej, znacznie większej układanki.*
 

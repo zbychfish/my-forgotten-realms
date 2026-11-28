@@ -32,6 +32,6 @@
 | Trakt do Waterdeep [76,78] | CVROA1 | ![Trakt do Waterdeep](../maps/CVROA1.webp){ width="100" } |
 | Waterdeep [77] | WATERD | ![Waterdeep](../maps/WATERD.webp){ width="100" } |
 | Ulcaster [85] | BG3900 | ![Ulcaster](../maps/BG3900.webp){ width="100" } |
-| Restenford [88] | BH0100 | ![Restenford](../maps/BH0100.webp){ width="100" } |
+| Lendore [88] | BH0100 | ![Lendore](../maps/LENDORE.webp){ width="100" } |
 
 

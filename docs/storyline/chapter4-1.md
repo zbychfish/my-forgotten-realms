@@ -1,6 +1,6 @@
 # Domknięcie kilku spraw
 
-![](../images/chap4.webp){ .center-img width="80%%" }
+![](../images/chap4.webp){ .center-img width="100%%" }
 
 *Mulahey i Tazok okazali się jedynie marionetkami. Prawdziwy mistrz rozwijającej się intrygi wciąż pozostawał poza zasięgiem Leecha. Jedno było pewne: ktoś żywił osobiste zainteresowanie jego śmiercią, choć młody gnom nie rozumiał dlaczego. Poszukiwania odpowiedzi trwały, a złowieszcza Knieja Otulisko stała się kolejnym celem wyprawy.*
 

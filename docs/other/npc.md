@@ -483,6 +483,8 @@
 |Sirius|BH0125|:material-close-circle:|🪦 - złodziej i intrygant|
 |Pheldman|BH0102|:material-check-circle:|sklepikarz z Restenford|
 |Ravella|BH0102|:material-check-circle:|strażniczka miejska|
+|Shargrailar|BG3400|:material-close-circle:|mag kultu Smoka|
+|Ravella|BG3300|:material-check-circle:|strażniczka miejska|
 
 Lendore - Restenford - Latarnia   - BH0125
 Lendore - Restenford - sklep Pheldmana   - BH0102
