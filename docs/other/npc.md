@@ -504,11 +504,17 @@
 |Durgig Shadowbrand|BG2800|:material-close-circle:|🪦 - opętany przez demona|
 |Dico|BG2800|:material-close-circle:|🪦 - opętany przez demona|
 |Presfiel|BG2800|:material-check-circle:|co demona z niej wypędzono|
-
-
-
-
-
+|Tuzt|BG3200|:material-close-circle:|🪦 - łowca głów, co dziecko chciał zabić|
+|Europea|BG3200|:material-check-circle:|dziecko z obrożą niewolnika|
+|Asnabel|BG3200|:material-close-circle:|🪦 - "łowczy" przypominający tych z odległej krainy Polonii|
+|Borland|BG3317|:material-check-circle:|handlarz substancji uzależniających|
+|Bran|BG3401|:material-check-circle:|kapłan Świtu Blane|
+|Ranthis|BG3401|:material-close-circle:|🪦 - kambion zapowiadający Lestraubimata|
+|Lestraubimat|BG3000|:material-close-circle:|🪦 - demon, którego zatrzymaliśmy|
+|Nagate|BG1900|:material-check-circle:|🪦 - sprzedawca rzadkich artefaktów|
+|Thamuz|BG1900|:material-close-circle:|🪦 - rywal Baldwina z Oka Gorgony|
+|Galatea|BG3302|:material-check-circle:|🪦 - nie warto walczyć o chłopa|
+|Branic, inspektor|BG3300|:material-check-circle:|kapłan Świtu Blane|
 
 Lendore - Restenford - Latarnia   - BH0125
 Lendore - Restenford - sklep Pheldmana   - BH0102
@@ -590,6 +596,8 @@ Wysoki Żywopłot - BG2300
 Świątynia Lathandera - przyświątynny westybuł - BG3401
 Świątynia Lathandera - wnętrze świątyni - BG3402
 Świątynia Lathandera - BG3400
+Beregost - dom z wejściem do Sekcji - BG3302
+Beregost - dom Borlanda - BG3317
 Beregost - Siedziba Travenhursta - BG3320
 Beregost - Oko Gorgony - G_GUILDA
 Beregost - kużnia - BG3301

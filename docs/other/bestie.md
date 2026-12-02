@@ -5,10 +5,11 @@ Ashirukuru
 Bazyliszek: bazyliszek mniejszy, bazyliszek większy
 Bełkotek: chory bełkotek
 Borsukołak
-Cień: wojownik Cienia, druid Cienia
+Cień: wojownik Cienia, druid Cienia, złodziej
 Chłód: hobgoblin z Chłodu
 Czarne Szpony: Czarne Szpony elita, Czarne Szpony generał
 Czerwony Mag: czarodziej, strażnik
+Demony: demon cienia, pomniejszy tanar'ri
 Demoniczny rycerz
 Dzik
 Etterkap
@@ -31,6 +32,7 @@ Mimik: agresywny młody mimik
 Niedźwiedziożuk
 Niedźwiedź: dziki niedźwiedź, niedźwiedź czarny, niedźwiedź jaskiniowy
 Obserwator: mniejszy obserwator
+Ognisty smokowiec
 Ogr: ogr, ogr berserker, ogr z plemienia Kharaza, ogr niszczyciel, ogrzy mag
 Ogrilion
 Ork: ork kapłan (szaman / Oko Gruumsha), ork łucznik, ork mag
@@ -47,7 +49,7 @@ Rycerz widmo
 Sekcja: zwiadowca Sekcji, elita Sekcji
 Szaroskóry: szaroskóry kapłan, szaroskóry wojownik, szaroskóry złodziej
 Szczur
-Szkielet, Szkielet wojownik, Szkieletowy wojownik
+Szkielet, Szkielet wojownik, Szkieletowy wojownik, Szkieletowy strażnik
 Szlam: musztardowy galaretowiec/szlam, ochrowy galaretowiec (szlam ochrowy), szary szlam
 Tasloi
 Troll: jęczący troll, troll pustynny

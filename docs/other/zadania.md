@@ -137,12 +137,113 @@
 |The Theft of the Warehouse|[Zobacz szczegóły](#q-133)|
 |The Hungry Halfling|[Zobacz szczegóły](#q-134)|
 |Foundations of Intrigue|[Zobacz szczegóły](#q-135)|
-|Liedel's Bounty: Aisha|[Zobacz szczegóły](#q-136)|
+|Liedel's Bounty: Europea|[Zobacz szczegóły](#q-136)|
 |Liedel's Bounty: Katreda|[Zobacz szczegóły](#q-137)|
 |Liedel's Bounty: Zhontac|[Zobacz szczegóły](#q-138)|
 |The Case of the Counterfeit Coins|[Zobacz szczegóły](#q-139)|
 |Rescuing Dynaheir|[Zobacz szczegóły](#q-140)|
 |Hamster Dilemma|[Zobacz szczegóły](#q-141)|
+|Bloody Petals|[Zobacz szczegóły](#q-142)|
+|Bombs over Beregost|[Zobacz szczegóły](#q-143)|
+|Bandits and Thieves|[Zobacz szczegóły](#q-144)|
+|Vault: Demon|[Zobacz szczegóły](#q-145)|
+|The Ulcaster Necromancer|[Zobacz szczegóły](#q-146)|
+|Street Levies|[Zobacz szczegóły](#q-147)|
+|Liedel's Bounty: Isla Darkcloak|[Zobacz szczegóły](#q-148)|
+|Liedel's Bounty: Lord Varlind|[Zobacz szczegóły](#q-149)|
+|Liedel's Bounty: Alaric|[Zobacz szczegóły](#q-150)|
+|Shadows of Knowledge|[Zobacz szczegóły](#q-151)|
+|Escort the Escort|[Zobacz szczegóły](#q-152)|
+|Shadow of Deception|[Zobacz szczegóły](#q-153)|
+|Shrouded Alliances|[Zobacz szczegóły](#q-154)|
+
+
+
+??? warning "Shrouded Alliances"
+    - **Zleceniodawca:** Ariosh w Oku Gorgony.
+    - Najlepszą obroną jest atak, mamy znaleźć słabe punkty inspektora Branica.
+    - Pomóc w tym może Czarna Lilia z Wrót Baldura.
+    <div id="q-154"></div>
+
+??? success "Shadow of Deception"
+    - **Zleceniodawca:** Ariosh w Oku Gorgony.
+    - Pojawił się inspektor, który ma zająć się przestępczością w mieście.
+    - Mamy go znaleźć i unieszkodliwić. Ma się z kims spotkac po zmroku na wchodzie miasteczka.
+    - Znajdujemy go i eliminujemy ale okazało się, że był to ustawka mająca na celu zdemaskować nas i informatora gildii.
+    - Inspektor Branic ma nas w garści. Ariosh akceptuje zaistniałą sytuację.
+    <div id="q-153"></div>
+
+??? warning "Escort the Escort"
+    - **Zleceniodawca:** Meridia w Oku Gorgony.
+    - Jedna z dziewczyn nie wróciła od klienta należy sprawdzić dlaczego.
+    - W miejscu schadzek znależli umierającą żonę klienta i zakrawiony kawałek sukienki.
+    - Meridia i Minsc zauważyli, że to kawałek amnijskiego mundury, więc warto poszukać w Nashkel.
+    <div id="q-152"></div>
+
+??? warning "Shadows of Knowledge"
+    - **Zleceniodawca:** Rigaldo w Oku Gorgony.
+    - Mamy odszukać zaginiioną księgę *Netheril’s Grimoire of Lost Arcana*.
+    - Ślad prowadzi do Ravenscara we Wrotach Baldura.
+    <div id="q-151"></div>
+
+??? warning "Liedel's Bounty: Alarica"
+    - **Zleceniodawca:** Liedel w Oku Gorgony.
+    - Mamy odnależć i zlikwidować ukrywającego się we Wrotach Alarica.
+    <div id="q-150"></div>
+
+??? warning "Liedel's Bounty: Lord Varlind"
+    - **Zleceniodawca:** Liedel w Oku Gorgony.
+    - Mamy odnależć i zlikwidować ukrywającego się we Wrotach Lorda Varlinda.
+    <div id="q-149"></div>
+
+??? warning "Liedel's Bounty: Isla Darkcloak"
+    - **Zleceniodawca:** Liedel w Oku Gorgony.
+    - Mamy odnależć i zlikwidować najsłynniejszą mistrzynię walk z tutejszych dołów. Już o niej słyszeliśmy gdy tam walczyliśmy.
+    <div id="q-148"></div>
+
+??? success "Street Levies"
+    - **Zleceniodawca:** Ariosh w Oku Gorgony.
+    - Mamy zebrać haracz z gospód w Beregost.
+    - W jednej karczmie odroczyliśmy płatność a w drugiej musieliśmy odnaleźć złodzieja, który zebrał myta podszywając się pod gildię.
+    - Ariosh zaakceptował naszą pracę.
+    <div id="q-147"></div>
+
+??? warning "The Ulcaster Necromancer"
+    - **Zleceniodawca:** Eloran w Świątyni Lathandera.
+    - W dopiero co oczyszczonych przez nas katakumbach w Ulcastre pojawił się nekromanta, trzeba go z tamtąd usunąć.
+    <div id="q-146"></div>
+
+??? success "Vault: Demon"
+    - **Zleceniodawca:** Kapłan w westubule Świątyni Lathandera.
+    - Pojawił się tam wysłannik demona, którego pokonujuemy a następnie dowiadujemy sie on Kelddatha Ormlyra, że prawdziwe zło właśnie wyłazi z piekielnego planu we wschodnich lasach.
+    - Poteżnego demona Lestraubimata odnajdujdemy w Lesie Pająków.
+    - Wracamy do świątyni i przekazujemy dobre wieści o odesłaniu zła skąd przyszło.
+    <div id="q-145"></div>
+
+??? success "Bandits and Thieves"
+    - **Zleceniodawca:** Eloran w Świątyni Lathandera.
+    - Mamy znaleźć członka Złodziei Cieni koło obozu bandytów i dowiedzieć się czego tam szuka.
+    - Odnaleźliśmy go na południe od obozów bandytów i przekonaliśmy aby nowej drogi życia szukał w posłudze kapłańskiej.
+    - Eloran podziekowała za pomoc.
+    <div id="q-144"></div>
+
+??? success "Bombs over Beregost"
+    - **Zleceniodawca:** Ariosh w Oku Gorgony.
+    - Złodzieje Cienia zaatakowali gildię w Beregost naszym zadaniem jest likwidacja ich forpoczty.
+    - Czyścimy ulice z wrogich najeźdźców i znajdujemy przy nich interesującą notatke, która przekazujemy Baldwinowi.
+    - Ten odczytuje notatke znalezioną przy jednym z ciał, która kieruje nas w kierunku lasów na północy aby wyprzedzić podążających tam rywali i wykupić drugi fragment Kerykeionu.
+    - Nagate koło obozu bandytów miała przy sobie kawałek poszukiwanego artefaktu ale nie udało się go zdobyć po pojawił się lider Złodziei Cieni Thamuz.
+    - Twierdził, że chcą uniemożliwić Baldwinowi złożenie Kerykeionu ponieważ wykorzysta go przeciwko innym.
+    - Tak czy inaczej musimy go zdobyć z rąk Thamuza i wracamy do gildii i po uporaniu się z tą przeszkodą wracamy do siedziby.
+    - Baldwin jest nam wdzęczny za pomoc.
+    <div id="q-143"></div>
+
+??? success "Bloody Petals"
+    - **Zleceniodawca:** Rigaldo w Oku Gorgony.
+    - Mamy zająć się biznesem handlu Czarnym Lotosem w Beregost i zdecydować czy go przejąć czy też skłonić lidera tej grupy do przyjęcia naszej protekcji.
+    - Borland zrozumiał, że propozycja była z tych nie do odrzucenia i przyjął nasze warunki.
+    - Rogaldo był zachwycony naszą skutecznością perswazji.
+    <div id="q-142"></div>
 
 ??? success "Hamster Dilemma"
     - **Zleceniodawca:** Minsc po spotkaniu handlarza zwierząt domowych w jarmarku Nashkel.
@@ -156,7 +257,7 @@
     - Poprosił o pomoc w uwolnieniu jego podopiecznej Dynaheir. Wiezione jest podobno w twerdzy gnolli na zachodzie.
     <div id="q-140"></div>
 
-??? warning "The Case of the Counterfeit Coins"
+??? success "The Case of the Counterfeit Coins"
     - **Zleceniodawca:** Gilbald w Oku Gorgony.
     - Ktoś użył fałszywych monet podczas gry w szulerni.
     - Przesluchując krupiera i burdel mamę ślad padł na lokalnego żebraka Heveca.
@@ -164,25 +265,34 @@
     - Postanawiamy spradzić kim była zleceniodawczyni.
     - Sam to córka szlachy zaściankowej z Nashkel - Samantha. Jej pokojówka dręczona przez nią postanowiła zlecić zabójstwo aby się jej pozbyć.
     - Nie mając złota, postanowiła użyć fałszywych monet. Darowaliśmy jej życie ale ma zgłosić się do straży i wyznać prawdę.
+    - Przekazujemy Cevecowi w Beregoście Xevecowi, że jego słowa zostały potwoerdzone i radzimy mu ukryc sie na jakiś czas aż sprawa przycichnie.
+    - Na koniec informujemy Gilbalda, kto z graczy używał fałszywych monet.
     <div id="q-139"></div>
 
-??? warning "Liedel's Bounty: Zhontac"
+??? success "Liedel's Bounty: Zhontac"
     - **Zleceniodawca:** Liedel w Oku Gorgony.
     - Celem jest nekromanta Zhontac, przebywające obecnie w Beregost a nikt nie lubi takich magów w pobliżu.
     - Chiał abyśmy pomogli mu w badaniach i dostarczyli mu zwłoki. Już nikogo nie wskrzesi.
+    - Potwierdzamy wykonanie zadania.
     <div id="q-138"></div>
 
-??? warning "Liedel's Bounty: Katreda"
+??? success "Liedel's Bounty: Katreda"
     - **Zleceniodawca:** Liedel w Oku Gorgony.
     - Mamy znaleźć niewolnice i uciekinierkę. Sprawa wydaje się bardzo dziwna.
+    - Katreda broniła lasu przed wycinką, którą planowałi łowczy.
+    - Głupcy nie posłuchali naszej propozycji aby zaprzestali i teraz nawożą ściółkę.
+    - Informujemy Katredę o rozwiązaniu problemy i udajemy się do Liedel przekonać się jak zareaguje na inne rozwiązanie tej sprawy.
+    - Liedel warunkowo zaakceptowała zaistniałą sutuację ale przetrzegła przed ponownym takim podejściem.
     <div id="q-137"></div>
 
-??? warning "Liedel's Bounty: Europea"
+??? success "Liedel's Bounty: Europea"
     - **Zleceniodawca:** Liedel w Oku Gorgony.
     - Mamy znaleźć niewolnice i uciekinierkę. Sprawa wydaje się bardzo dziwna.
+    - Europea okazała się młodą dziewczynką, która dorwała jakaś banda łowców głów. Odbiliśmy ją i ledwo żywą zabraliśmy ze sobą.
+    - Liedel była zniesmaczona, że ktoś handluje dziećmi i zatrzymała małą i planowała ukrócić proceder.
     <div id="q-136"></div>
 
-??? warning "Foundations of Intrigue"
+??? success "Foundations of Intrigue"
     - **Zleceniodawca:** Rigaldo w Oku Gorgony.
     - Mamy wesprzeć Procusa w Nashkel aby zbudować przyczółek organizacji w tym mieście i uniemożliwić działanie Złodziejom Cienia.
     - Najpierw przekonujemy handlarza na jarmarku w Nashkel aby sprzedał nam namiot, gdzie możemy zarządzać naszym wpływem na te tereny.
@@ -190,12 +300,14 @@
     - Udało się po zapewnienieu jej nietykalność poprzez kradzież obciążających ją dowodow z koszar w Nashkel.
     - Na koniec Procus chciał abyśmy wykradli nadmiarowe mieszki ze złotem w kilku miejscach w Nashkel.
     - Przekazujemy mu pieniądze i wracamy do Rigaldo.
+    - Zleceniodawca jest bardzo rad, że udało się wesprzeć Procusa. Raczej za niego wykonać całą robotę.
     <div id="q-135"></div>
 
-??? warning "The Hungry Halfling"
+??? success "The Hungry Halfling"
     - **Zleceniodawca:** Eloran w świątyni Lathandera.
     - Należy pozbyć się niziołka, który konsumuje podróżników. Jedzenie mięsa humanoidów nie przystoi damie!
     - Spotykamy ją w Samotnych Szczytach i likwidujemy.
+    - Eloran cieszy się, że nie staliśmy się potrawką.
     <div id="q-134"></div>
 
 ??? success "The Theft of the Warehouse"
@@ -505,6 +617,7 @@
     - Przekazujemy księgę orkowi ale okazuje się skradzione wcześniej księgi gdzieś sie zapodziały. Tylko jedna szcześliwie ocałała. Tak czy inaczej ork odszedł usatysfakcjonowany uzyskaniem dostępu do poszukiwanego przez niego poradnika.
     - Illasera podziękowała za odzyskaną księgę i zleciła przeszukanie terenu na północy, gdzie grasowała banda Weseli kompani z Luskan i odnależli magiczne lustro.
     - Odnależliśmy ich w jaskini kolo Nabvrzeżnego Traktu. Zostali opetani przez demona z wykopalisk. Udało się wypędzić demona z archeolożki Presfiel i odzyskać ramę poszukiwanego lustra.
+    - Gdy wróciliśmy do Illasery nie miała za złe, że lustro uległo zniszczeniu ale po kilku drinkach oznajmiła, że musi opuścić miasto i podąża do Baldurs Gate, gdzie jak ma nadzieję znowu się spotkają.
     <div id="q-87"></div>
 
 ??? warning "Vai's Bounty Upon Bandits"
@@ -715,7 +828,7 @@
     - Kivan jest zbyt wybuchowy, żeby postawić go twarzą w twarz z mordercą jego miłości. Wolimy wyeliminować Tazoka po cichu aby móc uratować Henninga.
     <div id="q-57"></div>
 
-??? warning "Destroy the Cursed Bracers"
+??? success "Destroy the Cursed Bracers"
     - **Zleceniodawca:** Melicamp po jego uratowaniu.
     - Musimy zebrać kamienie szlachetne konieczne to znalezienia przeklętych naramienników.
     - Znaleźliśmy cyrkon, który powinien nadawać się do budowanego urządzenia.
@@ -728,6 +841,9 @@
     - Po rozwiązaniu problem wzieliśmy rudę i zanieśliśmy ją do Taeroma, ktory dwa dni póżniej miał juz gotowe urządzenie.
     - Odebrawszy urządzenie udaliśmy sie do Taeroma, który wyśledził dzieki niemu poszukiwane naramienniki w Gullykin. Miała je nosić Iris Cotton.
     - Iris zmieniła się w zwierzę (wiwewiórkę) podobnie jak Melikamp. Mąż nieszczęsnej ma ją zabrać do Thalantyra i my też powinniśmy tam się udać.
+    - U maga w Wysokim Żywopłocie udało się wspolnie wypowiedzieć inkantację, która odczyniła panią Cotton i zatrzymała przeklęte karwasze.
+    - Thalantyr wysłał nas do Tauroma w Beregoście abyśmy zanieśli mu je do zniszczenia w jego piecu.
+    - Tam w końcu udaje się je zniszczyć. Kowal zaproponował aby wykuć z resztek nowy magiczny przedmiote ale rezygnujemy z tego pomysłu. Już wystarczająco długo musieliśmy sie zajmować tym przeklętym przedmiotem.
     <div id="q-56"></div>
 
 ??? success "Melicamp the Chicken"
