@@ -1,5 +1,7 @@
 # Na rozstajach Beregostu
 
+![](../images/chap4-5.webp){ .center-img width="100%%" }
+
 ## Nadbrzeżny Trakt&nbsp;<span class="cb">98</span> { .divider }
 
 ![Nadbrzeżny Trakt](../maps/BG2800.webp){ .center-img width="40%" }

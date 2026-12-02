@@ -1,2 +1,2 @@
-# Na ratunek niewieści
+# Na ratunek niewieście
 
