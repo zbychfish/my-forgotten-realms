@@ -119,7 +119,7 @@
 |Madame Meridia|H_GUILDA|:material-check-circle:|burdel mama|
 |Darius|H_GUILDA|:material-check-circle:|podwładny Madame Meridii|
 |Rafaela|H_GUILDA|:material-check-circle:|podwładna Madame Meridii|
-|Ilena|H_GUILDA|:material-check-circle:|podwładna Madame Meridii|
+|Ilena|H_GUILDA|:material-check-circle:|podwładna Madame Meridii, co ją chciał amnijski żołnierz zniewolić|
 |Miria|H_GUILDA|:material-check-circle:|podwładna Madame Meridii|
 |Diomedes|H_GUILDA|:material-check-circle:|zarządzający walkami w Oku Gorgony|
 |kot Shadow|H_GUILDA|:material-check-circle:|kot Diomedesa|
@@ -515,7 +515,34 @@
 |Thamuz|BG1900|:material-close-circle:|🪦 - rywal Baldwina z Oka Gorgony|
 |Galatea|BG3302|:material-check-circle:|🪦 - nie warto walczyć o chłopa|
 |Branic, inspektor|BG3300|:material-check-circle:|kapłan Świtu Blane|
+|Borda|BG4700|:material-close-circle:|🪦 - co Brage'a do szaleństwa doprowadził|
+|Jared|BG4600|:material-check-circle:|co niedźwiedzi się boi|
+|Laurel|BG4600|:material-check-circle:|bełkotkom mówi nie|
+|Neville|BG4600|:material-close-circle:|🪦 - rabuś idiota|
+|Stillind|BG5100|:material-check-circle:|co stracił drużynę w twierdzy gnolli|
+|Gnarl|BG5100|:material-close-circle:|🪦 - ogr co mostowej przeprawy strzegł|
+|Hairtooth|BG5100|:material-close-circle:|🪦 - ogr co mostowej przeprawy strzegł|
+|Garret|BG5100|:material-close-circle:|🪦 - kolejny kontraktor ze zbyt dużymi ambicjami|
+|Boopgloomrak|BG5101|:material-close-circle:|🪦 - xvart z kawałkiem artefaktu w kieszeniach|
+|Zara|BG5100|:material-close-circle:|🪦 - kolejny kontraktor ze zbyt dużymi ambicjami|
+|Allister|BG5100|:material-close-circle:|🪦 - kolejny kontraktor ze zbyt dużymi ambicjami|
+|Hulgaar|BG5100|:material-close-circle:|🪦 - kolejny kontraktor ze zbyt dużymi ambicjami|
+|Sikhr|CD5104|:material-close-circle:|🪦 - szaman starych gnolli|
+|Putkht|BG5100|:material-close-circle:|🪦 - strażnik wieży|
+|Hvalanya|CD5106|:material-close-circle:|🪦 - liderka gnolli w twierdzy|
+|Dynaheir|BG5100|:material-check-circle: postać przyłączalna|czarodziejka z Raszemen|
+|Aaron|BG5100|:material-check-circle: postać przyłączalna|co mu gnolle pannę zaciupały|
+|Orgmall|L#ORM1|:material-check-circle: postać przyłączalna|gadające szczątki orrmyra|
+|Omglaglarg|L#ORM1|:material-check-circle: postać przyłączalna|gadające szczątki orrmyra|
+|Isley|BG4800|:material-close-circle:|🪦 - ten co porwał kurtyzanę i zabił żonę|
 
+Skała Ormyrrów - L#ORM1 
+Twierdza Gnolli - jaskinia - CD5106
+Twierdza Gnolli - jaskinie - CD5104
+Twierdza Gnolli - jaskinia - BG5101
+Twierdza Gnolli - BG5100
+Rzeka Niedźwiedzia - BG4600
+Wioska Xvartów - BG4700
 Lendore - Restenford - Latarnia   - BH0125
 Lendore - Restenford - sklep Pheldmana   - BH0102
 Lendore - Restenford - świątynia Phalkon - BH0302

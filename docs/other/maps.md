@@ -18,7 +18,7 @@
 | Dolina Grobowców [32] | BG5000 | ![Kopalnia Nashkel](../maps/BG5000.webp){ width="100" } |
 | Równina Ostrych Kłów [39,57] | BG3500 | ![Kopalnia Nashkel](../maps/BG3500.webp){ width="100" } |
 | Las Pająków [40,56,103] | BG3000 | ![Las Pająków](../maps/BG3000.webp){ width="100" } |
-| Starożytne Ruiny [47] | BG4100 | ![Starożytne Ruiny](../maps/BG4100.webp){ width="100" } |
+| Starożytne Ruiny [47,116] | BG4100 | ![Starożytne Ruiny](../maps/BG4100.webp){ width="100" } |
 | Góry Bełkotków [49] | BG5500 | ![Góry Bełkotków](../maps/BG5500.webp){ width="100" } |
 | Gullykin [50,58,84] | BG4000 | ![Gullykin](../maps/BG4000.webp){ width="100" } |
 | Knieja Larsa [53,100] | BG2900 | ![Gullykin](../maps/BG2900.webp){ width="100" } |
@@ -33,5 +33,8 @@
 | Waterdeep [77] | WATERD | ![Waterdeep](../maps/WATERD.webp){ width="100" } |
 | Ulcaster [85] | BG3900 | ![Ulcaster](../maps/BG3900.webp){ width="100" } |
 | Lendore [88] | BH0100 | ![Lendore](../maps/LENDORE.webp){ width="100" } |
-| Wioska Xvartów [106] | BG4700 | ![Wioska Xvartówx](../maps/BG4700.webp){ width="100" } |
-
+| Wioska Xvartów [107] | BG4700 | ![Wioska Xvartówx](../maps/BG4700.webp){ width="100" } |
+| Rzeka Niedżwiedzia [108,115,117] | BG4600 | ![Rzeka Niedżwiedzia](../maps/BG4600.webp){ width="100" } |
+| Twierdza Gnolli [109,114,118] | BG5100 | ![Twierdza Gnolli](../maps/BG5100.webp){ width="100" } |
+| Skała Ormyrrów [110,112] | L#ORM1 | ![Skała Orrmyrów](../maps/LORM1.webp){ width="100" } |
+| Kurhany na grani [111,113] | L#ORM2 | ![Kurhany na grani](../maps/LORM2.webp){ width="100" } |

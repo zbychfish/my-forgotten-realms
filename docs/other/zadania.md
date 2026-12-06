@@ -156,8 +156,68 @@
 |Escort the Escort|[Zobacz szczegóły](#q-152)|
 |Shadow of Deception|[Zobacz szczegóły](#q-153)|
 |Shrouded Alliances|[Zobacz szczegóły](#q-154)|
+|Jared and the Bear|[Zobacz szczegóły](#q-155)|
+|The Gibberling Hordes|[Zobacz szczegóły](#q-156)|
+|Securing the Gnoll Stronghold|[Zobacz szczegóły](#q-157)|
+|Dynaheir's Missing Journal|[Zobacz szczegóły](#q-158)|
+|Ormyrrs' Peak|[Zobacz szczegóły](#q-159)|
+|Doggy Life, Doggy Death|[Zobacz szczegóły](#q-160)|
+|Dreamheart|[Zobacz szczegóły](#q-161)|
+|A Strange Piece of Cloth - Reconstructed|[Zobacz szczegóły](#q-162)|
 
 
+??? warning "A Strange Piece of Cloth - Reconstructed"
+    - **Zleceniodawca:** Sandrah po zidentyfikowaniu wszystkich trzech skrawkow materiału.
+    - Wiadomo, że potomstwo Bhaala wywożono z Waterdeep. Ale kim były dzieci i kto je chciał ukryć dalej było zagadką, którą prawdopodobnie może rozwiązać Elminster.
+    <div id="q-162"></div>
+
+??? warning "Dreamheart"
+    - **Zleceniodawca:** Serce Snu w jaskini wykopalisk w innym planie.
+    - Prosi o zgładzenie pięciu widmowych wilków nękających to miejsce.
+    - Znajdujemy je nieopodal jaskini i przynosimy łeb przywódcy hordy wilków zombie.
+    - Serce Snu prosi nas jeszcze o napełnienie garna wodą z wodospadu w Wodogrzmotach Driad i zasadzenie drzewa przed wejście do jaskini.
+    <div id="q-161"></div>
+
+??? success "Doggy Life, Doggy Death"
+    - **Zleceniodawca:** Kości psa znalezione niedaleko górskich kurhanów.
+    - Składamy kości w grobie miłośnika psów.
+    <div id="q-160"></div>
+
+??? success "Ormyrrs' Peak"
+    - **Zleceniodawca:** Szczątki bestii na skale Orrmyrów.
+    - Jeśli przystoimi ich szczątki odwzajemnią się skarbem.
+    - Koronę zdobyliśmy przy psychopacie w twierdzy gnolli a pierścień książąt i gwiezdny szafirm mieliśmy w sakiewkach.
+    - Musimy znaleźć jeszcze złoty ząb
+    - I udaje się w pobliskich kurhanach.
+    - Wracamy i przyozdobiamy szczątki do końca za co otrzymujemy informację o złożonych niedaleko skarbach.
+    <div id="q-159"></div>
+
+??? success "Dynaheir's Missing Journal"
+    - **Zleceniodawca:** Dynaheir podczasj jej uwolnieni w twierdzy gnolli.
+    - Zaginął jej dziennik i prosi o pomoc w jego odnalezieniu.
+    - Przy rzece Niedźwiedziej spotykamy ponownie Drizzta, który znalazł stronę z dziennika i zaoferował swoją pomoc w odnależieniu zguby.
+    - Spotkaliśmy jedynie grupe nieagresywnych gnolli mających stycznać z dziennikiem ale własność Dynaheir nie była w ich posiadaniu.
+    - Po całym dniu poszukiwań wrócili do miejsc gdzie spotkali Drizzta i temu udało się szczęścliwie znaleźć zgubę.
+    <div id="q-158"></div>
+
+??? warning "Securing the Gnoll Stronghold"
+    - **Zleceniodawca:** Stillind przy moście do twierdzy gnolli.
+    - Chciałby abyśmy pomścili jego towarzyszy zabitych przez gnolle.
+    - Odnajduje trzech wspomnianych przez Stillinda przywódców gnolli i konczymy ich żywot.
+    - Po złożeniu raportu kapitanowi dowiadujemy się, że to jeszcze nie koniec i mamy się z nim spotkać przy jednej z wież twierdzy.
+    - Prosi nas o dostarczenie do twierdzy opatrunków z Nashkel, które przydadza się jesli nadciągająca odsiecz z Amn będzie musiała ponownie odeprzeć gnolle.
+    <div id="q-157"></div>
+
+??? success "The Gibberling Hordes"
+    - **Zleceniodawca:** Laurel niedaleko rzece Niedźwiedziej.
+    - Prosi o pomoc w wybiciu "hord" bełkotków, co oczywiście czynimi.
+    <div id="q-156"></div>
+
+??? success "Jared and the Bear"
+    - **Zleceniodawca:** Jared przy moście na rzece Niedźwiedziej.
+    - Jared próbuje pokonać rzekę ale mostu strzeże niedźwiedź.
+    - Po jego pokonaniu Jared może kontynuować swoją wędrówkę.
+    <div id="q-155"></div>
 
 ??? warning "Shrouded Alliances"
     - **Zleceniodawca:** Ariosh w Oku Gorgony.
@@ -178,6 +238,7 @@
     - Jedna z dziewczyn nie wróciła od klienta należy sprawdzić dlaczego.
     - W miejscu schadzek znależli umierającą żonę klienta i zakrawiony kawałek sukienki.
     - Meridia i Minsc zauważyli, że to kawałek amnijskiego mundury, więc warto poszukać w Nashkel.
+    - Koło wieży ciśnień natykają się na Isleya ze związaną Ilena i udaje im się uwolnić ją.
     <div id="q-152"></div>
 
 ??? warning "Shadows of Knowledge"
@@ -252,9 +313,10 @@
     - Na szczęście Edward mały chłopiec z chęcią zaopiekował się małym gryzoniem.
     <div id="q-141"></div>
 
-??? warning "Rescuing Dynaheir"
+??? success "Rescuing Dynaheir"
     - **Zleceniodawca:** Minsc w Nashkel.
     - Poprosił o pomoc w uwolnieniu jego podopiecznej Dynaheir. Wiezione jest podobno w twerdzy gnolli na zachodzie.
+    - Ratujemy ją w twierdzy gnolli.
     <div id="q-140"></div>
 
 ??? success "The Case of the Counterfeit Coins"
@@ -337,6 +399,7 @@
     - W wizji Leech widzi rozmowe pomiędzy Sandrah a Elminsterem.
     - Elminster wyznaje, że nienawidzi Bhaala za to ze odebrał mu żonę i matkę Sangrah - Khalindrę.
     - Khalindra miała zrodzić dziecko Bhaala umierając podczas połogu.
+    - Sandrah chce aby ojciec wyjawił prawdę o historii jej matki i zrodzonego z niej dziecka Bhaala.
     <div id="q-130"></div>
 
 ??? success "Clear out Abandoned Guardhouse"
@@ -734,12 +797,17 @@
     - **Zleceniodawca:** Pani Brunnstein przy Bekającym Smoku w Nashkel
     - Prosi o pomoc w odnalezieniu jej syna Aarona.
     - W Wodogzmotach Driad odnajdujemy ducha Mariny, która czeka na Aarona porwanego przez jakieś stwory.
+    - Arrona znajdujemy w twierdzy gnolli.
+    - Wracamy z nim do matki a ten prosi nas abyśmy odnieżli pierścień duchowi Mariny bo sam nie jest w stanie.
     <div id="q-70"></div>
 
-??? warning "Stronghold and Its Shadows"
+??? success "Stronghold and Its Shadows"
     - **Zleceniodawca:** Sistriya w Nashkel
     - Uciekając przed gnolami w ich twierdzy zostawiła notatki w krainie cienia a klucz do portalu schowała pomiedzy kamieniami twierszy.
     - Prosi o dostarczenie notatek.
+    - Znajdujemy portal i eksplorujemy twierdzę w wersji cienia.
+    - Znajdujemy księge oraz dwa zwoje z notatkami i wracamy do fizycznego planu.
+    - Zwracamy je Sistryi w Nashkel.
     <div id="q-69"></div>
 
 ??? failure "Edwin and Dynaheir"
@@ -753,7 +821,7 @@
     - Otrzymał romantyczne wyjaśnienie.
     <div id="q-67"></div>
 
-??? warning "Captain Brage's Guilt"
+??? success "Captain Brage's Guilt"
     - **Zleceniodawca:** Jeden z amnijskich żołnierzy w garnizonie w Nashkel
     - Dobrze by było zrozumieć co kryje się dokłądnie za zniknięciem kapitana i śmiercią jego rodziny.
     - Hick wspomniał coś o jakimś mieczu.
@@ -762,6 +830,8 @@
     - Nalin potwierdził, że miecz, który dostał Brage'a jest przeklęty i porposił o kontynuacje śledztwa.
     - W obozie bandytów znależliśmy list do Tazoka od Bordy, który był zleceniobiorcą, jego kontakt powinniśmy znaleźć w jarmarku Nashkel.
     - Niestety kontakt niedostępny zginął wcześniej z naszej ręki, może znajdziemy inny trop?
+    - Natykamy się koło wioski xvartów na Bordę, który miał przy sobie miecz zamówiony przez Brage'a jak i list od Tazoka jasno potwierdzający spisek mający na celu sianie zamętu w Nashkel. Powinniśmy wrócić z tymi dowodami.
+    - W nashkel po pokazaniu dowodów spisku przeciowko kapitanowi udaje się doprowadzic do procesu podczas którego zostaje on zwolniony z kary i przestaje byc żołnierzem.
     <div id="q-66"></div>
 
 ??? success "Prism the Sculptor"
