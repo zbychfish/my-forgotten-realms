@@ -1,5 +1,7 @@
 # Na ratunek niewieście
 
+![](../images/chap4-6.webp){ .center-img width="100%%" }
+
 ## Wioska Xvartów&nbsp;<span class="cb">107</span> { .divider }
 
 ![Wioska Xvartów](../maps/BG4700.webp){ .center-img width="40%" }
